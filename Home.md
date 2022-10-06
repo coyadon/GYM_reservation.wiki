@@ -1,6 +1,7 @@
 Welcome to the GYM_reservation wiki!
 
-###app.py
+### app.py
+
 
 import os.path
 import toga
@@ -362,7 +363,7 @@ class main_win(toga.App):
 def main():
     return main_win()
 
-#이 코드는 각각의 화면으로 옮기는 함수를 저장하고 값을 받아와야하는 화면을 함수화하여 저장하였습니다.
+이 코드는 각각의 화면으로 옮기는 함수를 저장하고 값을 받아와야하는 화면을 함수화하여 저장하였습니다.
 
 ### login.py
 import toga
@@ -441,7 +442,10 @@ class login:
     def login_sucs(self):
         self.fail.text = "로그인 성공"
         self.nex_page()
-#이 코드는 처음 화면을 시작했을 때, 로그인을 보여주는 코드입니다.
+
+
+
+이 코드는 처음 화면을 시작했을 때, 로그인을 보여주는 코드입니다.
 
 
 ### check.py
@@ -540,9 +544,9 @@ class reservetime:
         reserve_box.add(button_box2)
         return reserve_box
 
-#이 코드는 예약할 버튼을 눌렀을 때, 그것에 대한 시간을 알려주고 고를 수 있게 하는 코드입니다.
+이 코드는 예약할 버튼을 눌렀을 때, 그것에 대한 시간을 알려주고 고를 수 있게 하는 코드입니다.
 
-### traffic.py
+### traffic.p
 
 """
 My first application
@@ -679,5 +683,5 @@ class select_exercise:
         button_box.add(finish_button)
         main_box.content = button_box
         return main_box
-#이 코드는 로그인을 한 후, 운동 종류에 대해서 선택하는 화면을 보여주는 코드입니다.
+이 코드는 로그인을 한 후, 운동 종류에 대해서 선택하는 화면을 보여주는 코드입니다.
 
